@@ -4,10 +4,10 @@ import { FaWhatsapp, FaFacebook, FaInstagram, FaTiktok, FaLinkedin } from 'react
 const Footer = () => {
   const socialLinks = [
     { name: 'WhatsApp', url: 'https://wa.me/256758104900', icon: FaWhatsapp, color: '#25D366' },
-    { name: 'Facebook', url: 'https://facebook.com/kleindrive', icon: FaFacebook, color: '#1877F2' },
-    { name: 'Instagram', url: 'https://instagram.com/kleindrive', icon: FaInstagram, color: '#E4405F' },
-    { name: 'TikTok', url: 'https://tiktok.com/@kleindrive', icon: FaTiktok, color: '#000000' },
-    { name: 'LinkedIn', url: 'https://linkedin.com/company/kleindrive', icon: FaLinkedin, color: '#0A66C2' }
+    { name: 'Facebook', url: 'https://www.facebook.com/kleindrive', icon: FaFacebook, color: '#1877F2' },
+    { name: 'Instagram', url: 'https://www.instagram.com/kleindrive', icon: FaInstagram, color: '#E4405F' },
+    { name: 'TikTok', url: 'https://www.tiktok.com/@kleindrive', icon: FaTiktok, color: '#000000' },
+    { name: 'LinkedIn', url: 'https://www.linkedin.com/company/kleindrive', icon: FaLinkedin, color: '#0A66C2' }
   ];
 
   return (
