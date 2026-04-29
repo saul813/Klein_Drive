@@ -21,7 +21,7 @@ const Home = () => {
   return (
     <>
       <div
-        className="container"
+        className="container hero-section"
         style={{
           backgroundImage: `url(${images[currentImageIndex]})`,
           backgroundSize: 'cover',
@@ -34,7 +34,7 @@ const Home = () => {
         }}
       >
         <div
-          className="glass-card"
+          className="glass-card hero-card"
           style={{
             padding: '2rem',
             textAlign: 'center',
